@@ -1,0 +1,13 @@
+data/*
+!data/README.md
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pt
+*.pkl
+.DS_Store
+Thumbs.db
